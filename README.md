@@ -6,7 +6,7 @@ Completed as part of the Epitech Barcelona minor.
 
 ## Techniques covered
 
-- Collision-check optimization through spatial partitioning. Aircraft are grouped into map quadrants to narrow the set of collision candidates.
+- Spatial partitioning into map quadrants as a collision-check optimization technique. The current implementation iterates all four quadrants and skips collision checks for aircraft inside control-tower coverage.
 - Scenario parsing, aircraft movement, and hitbox intersection checks in C and CSFML.
 
 ## Build and run
