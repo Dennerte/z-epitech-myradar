@@ -4,6 +4,11 @@ A C and CSFML air-traffic simulation. It loads a scenario, moves aircraft across
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Collision-check optimization through spatial partitioning. Aircraft are grouped into map quadrants to narrow the set of collision candidates.
+- Scenario parsing, aircraft movement, and hitbox intersection checks in C and CSFML.
+
 ## Build and run
 
 From the repository root in a Linux shell, with Make, Clang, and the CSFML development libraries installed:
